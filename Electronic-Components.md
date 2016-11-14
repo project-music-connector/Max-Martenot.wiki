@@ -12,7 +12,6 @@ Switches control the sound oscillation generated. Digital I/O pins on the Arduin
 LEDs indicate whether the switch is on or off.
 
 * Code: 
-
 ```Arduino
    if (digitalRead(switch1)) {
     digitalWrite(led1,HIGH);
@@ -20,3 +19,4 @@ LEDs indicate whether the switch is on or off.
     digitalWrite(led1,LOW);
    }
 ```
+* Circuit: D I/O-->LED-->GND
